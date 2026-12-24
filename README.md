@@ -30,15 +30,13 @@ Plan hikes, save offline maps, read trail signs with Gemini, and keep a photo jo
 
 ### [MyCineList](https://github.com/BeToVan1/MyCineList) · [Live demo](https://mycinelist-cyan.vercel.app/)
 
+<a href="https://mycinelist-cyan.vercel.app/"><img align="right" width="184" alt="MyCineList Discover page" src="https://raw.githubusercontent.com/BeToVan1/MyCineList/main/docs/preview.png"></a>
+
 Find movies, rate what you watch, and share a list that stays up to date as your ratings change.
 
 *JavaScript, Express, MongoDB*
 
-### [Stock Predictor](https://github.com/BeToVan1/StockPredictor)
-
-Explore how a neural network uses historical closing prices to forecast a stock price several trading days ahead.
-
-*Python, TensorFlow, NestJS, React*
+<br clear="all">
 
 ## Technical skills
 
