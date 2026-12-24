@@ -2,7 +2,7 @@
 
 **Software Engineer · Orange County, CA**
 
-I build Python services and web applications that help people explore unfamiliar code, plan hikes, and share recommendations. I studied computer science at UC Irvine and evaluated audio translation models at LunarTech.
+I enjoy coding because it gives me the freedom to turn ideas into something tangible. Whether I'm exploring a new technology or building something I wish existed, I'm always looking for opportunities to learn and improve as a developer.
 
 [Portfolio](https://bevan-portfolio-eta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bevan-to-076206245/) · [Email](mailto:BevanTo49797@gmail.com)
 
