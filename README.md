@@ -8,9 +8,9 @@ I enjoy coding because it gives me the freedom to turn ideas into something tang
 
 ## Selected work
 
-### [Codebase Archaeologist](https://github.com/BeToVan1/CodebaseArchaeologist) · [Live demo](https://python-codebase-archaeologist.bevanto49797.chatgpt.site/)
+<a href="https://python-codebase-archaeologist.bevanto49797.chatgpt.site/"><img align="left" width="54" height="114" alt="Codebase Archaeologist logo" src="logos/archaeologist.png"></a>
 
-<a href="https://python-codebase-archaeologist.bevanto49797.chatgpt.site/"><img align="right" width="184" alt="Codebase Archaeologist preview" src="https://raw.githubusercontent.com/BeToVan1/CodebaseArchaeologist/main/docs/preview.png"></a>
+### [Codebase Archaeologist](https://github.com/BeToVan1/CodebaseArchaeologist) · [Live demo](https://python-codebase-archaeologist.bevanto49797.chatgpt.site/)
 
 Explore Python repositories with an interactive dependency map and AI explanations linked to source code.
 
@@ -18,9 +18,9 @@ Explore Python repositories with an interactive dependency map and AI explanatio
 
 <br clear="all">
 
-### [Trail Junction](https://github.com/BeToVan1/TrailJunction) · [Live demo](https://trail-junction.web.app/)
+<a href="https://trail-junction.web.app/"><img align="left" width="54" height="114" alt="Trail Junction logo" src="logos/trail.png"></a>
 
-<a href="https://trail-junction.web.app/"><img align="right" width="184" alt="Trail Junction preview" src="https://raw.githubusercontent.com/BeToVan1/TrailJunction/main/docs/preview.png"></a>
+### [Trail Junction](https://github.com/BeToVan1/TrailJunction) · [Live demo](https://trail-junction.web.app/)
 
 Plan hikes, save offline maps, read trail signs with Gemini, and keep a photo journal.
 
@@ -28,9 +28,9 @@ Plan hikes, save offline maps, read trail signs with Gemini, and keep a photo jo
 
 <br clear="all">
 
-### [MyCineList](https://github.com/BeToVan1/MyCineList) · [Live demo](https://mycinelist-cyan.vercel.app/)
+<a href="https://mycinelist-cyan.vercel.app/"><img align="left" width="54" height="114" alt="MyCineList logo" src="logos/cine.png"></a>
 
-<a href="https://mycinelist-cyan.vercel.app/"><img align="right" width="184" alt="MyCineList Discover page" src="https://raw.githubusercontent.com/BeToVan1/MyCineList/main/docs/preview.png"></a>
+### [MyCineList](https://github.com/BeToVan1/MyCineList) · [Live demo](https://mycinelist-cyan.vercel.app/)
 
 Find movies, rate what you watch, and share a list that stays up to date as your ratings change.
 
